@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/util/SessaoUsuario.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/view/TelaRelatorios.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/view/TelaMedico.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/dao/ConsultaDAO.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/dao/PacienteDAO.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/dao/UsuarioDAO.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/view/TelaLogin.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/util/GerarPDF.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/view/TelaDashboard.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/view/TelaPaciente.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/model/Paciente.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/dao/MedicoDAO.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/model/Usuario.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/model/Medico.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/view/MenuPrincipal.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/model/Consulta.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/connection/ConnectionFactory.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/view/TelaConsulta.java</file>
+            <file>file:/C:/Users/Jose%20Nhanga/Documents/NetBeansProjects/SistemaClinica/src/sistemaclinica/SistemaClinica.java</file>
+        </group>
+    </open-files>
+</project-private>
